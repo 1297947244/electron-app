@@ -16,7 +16,7 @@ const createWindow = () => {
   console.log(16, process.env.ELECTRON_RENDERER_URL)
   if (process.env.ELECTRON_RENDERER_URL) {
     win.loadURL(process.env.ELECTRON_RENDERER_URL);
-    // win.loadURL('https://math.xueqiulearning.com/mx_course_h5/');
+    // win.loadURL('https://aa.xxx.com/mx_course_h5/');
   } else {
     win.loadFile(path.join(__dirname, '../renderer/index.html'));
   }
