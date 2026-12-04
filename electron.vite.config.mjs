@@ -9,6 +9,22 @@ export default defineConfig({
   main: {},
   preload: {},
   renderer: {
+    build: {
+      rollupOptions: {
+        output: {
+          manualChunks(id) {
+            const normalized = id.replaceAll('\\', '/')
+            if (!normalized.includes('node_modules/')) return
+            if (normalized.includes('react-router') || normalized.includes('@remix-run')) return 'router'
+            if (
+              normalized.includes('/react-dom/') ||
+              normalized.includes('/react/') ||
+              normalized.includes('/scheduler/')
+            ) return 'react'
+          }
+        }
+      }
+    },
     plugins: [
       react(),
       {
