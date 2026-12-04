@@ -1,0 +1,14 @@
+.info {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 8px 16px;
+
+  dt {
+    font-weight: bold;
+  }
+
+  dd {
+    margin: 0;
+    word-break: break-all;
+  }
+}

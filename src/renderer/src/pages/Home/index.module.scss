@@ -1,0 +1,17 @@
+.topBar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  h1 {
+    font-size: 22px;
+  }
+
+  nav a {
+    margin-left: 16px;
+
+    &:global(.active) {
+      font-weight: bold;
+    }
+  }
+}
